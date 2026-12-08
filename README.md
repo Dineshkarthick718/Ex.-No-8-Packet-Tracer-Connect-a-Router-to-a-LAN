@@ -1,5 +1,5 @@
 # Ex. No: 8   Packet Tracer: Connect a Router to a LAN
-# Date: ___________
+# Date: 08.12.26
 ________________________________________<br>
 # Objective
 Configure and verify router LAN/WAN interfaces in Cisco Packet Tracer and test end-to-end connectivity.<br>
@@ -15,7 +15,8 @@ ________________________________________<br>
 •	Copper straight-through cables for LAN links; Serial DCE/DTE cable for WAN link <br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1—S1—PC1/PC2 and R2—S2—PC3/PC4, plus R1–R2 Serial link S0/0/0.)<br>
+<img width="1917" height="875" alt="image" src="https://github.com/user-attachments/assets/d24cb512-9bf3-461d-9609-d0ae593ac34d" />
+
 ________________________________________<br>
 Addressing Table (from activity)<br>
 Device	Interface	IP Address	Subnet Mask	Default Gateway<br>
@@ -112,9 +113,17 @@ ________________________________________<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
 •	show ip interface brief on R1 and R2 (after configuration)<br>
+<img width="1911" height="1005" alt="image" src="https://github.com/user-attachments/assets/3438119c-bf06-48fa-98db-a0ab32dffc11" />
+
 •	show ip route on R1 and R2<br>
+<img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/52629716-2031-48af-a1e8-0de3002d57b9" />
+
 •	Successful ping PC1 → PC4; R2 → PC2<br>
+<img width="1735" height="605" alt="image" src="https://github.com/user-attachments/assets/376d6ab9-acbc-499e-a3d8-0a0d548b4d05" />
+
 •	Interface up messages after no shutdown on each link <br>
+<img width="1907" height="1035" alt="image" src="https://github.com/user-attachments/assets/479ac486-84e1-4b5a-aaf0-5deb5ada3375" />
+
 ________________________________________<br>
 # Result
 R1 and R2 were configured with correct IPv4 addresses and interface descriptions, links were brought up, routing tables showed connected networks, and end-to-end connectivity between PCs across the WAN link was verified using pings. The configurations were saved to NVRAM for persistence.<br>
